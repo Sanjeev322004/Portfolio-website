@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sanjeev | Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          boxShadow: {
+            soft: '0 10px 25px rgba(0,0,0,0.08)'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-gray-100 text-gray-800 dark:bg-gray-900 dark:text-gray-100 transition-colors duration-300">
+
+<!-- Navbar -->
+<nav class="bg-white/80 dark:bg-gray-800/80 backdrop-blur sticky top-0 z-50 shadow-sm">
+  <div class="max-w-6xl mx-auto flex justify-between items-center p-4">
+    <h1 class="text-xl font-bold">Sanjeev Kumar Pandey</h1>
+    <div class="flex items-center gap-4">
+      <a href="#about" class="hover:text-blue-500">About</a>
+      <a href="#projects" class="hover:text-blue-500">Projects</a>
+      <a href="#contact" class="hover:text-blue-500">Contact</a>
+      <button onclick="toggleTheme()" class="border px-3 py-1 rounded-lg text-sm">
+        🌙
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="text-center py-20 px-4">
+  <h2 class="text-4xl md:text-5xl font-bold">Hi, I'm Sanjeev 👋</h2>
+  <img src="C:\Users\ACER\Downloads\WhatsApp Image 2024-03-05 at 11.23.07 PM (1).jpeg" 
+     alt="Profile Photo" 
+     class="w-32 h-32 mx-auto rounded-full shadow-lg mb-4 object-cover">
+  <p class="mt-4 text-lg text-gray-600 dark:text-gray-300">
+    Software Developer • DSA Enthusiast • Data Enthusiast
+  </p>
+  <div class="mt-6 flex justify-center gap-4">
+    <a href="#projects" class="bg-blue-500 text-white px-6 py-2 rounded-xl shadow-soft hover:scale-105 transition">View Projects</a>
+    <a href="#contact" class="border px-6 py-2 rounded-xl hover:scale-105 transition">Contact Me</a>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about" class="max-w-5xl mx-auto px-6 py-12">
+  <h2 class="text-2xl font-bold mb-4">About Me</h2>
+  <p class="text-gray-600 dark:text-gray-300 leading-relaxed">
+    As an aspiring Software Developer and DSA Enthusiast, I specialize in building efficient,
+    scalable applications using Java and Python. I have a strong focus on optimizing Data Structures
+    for performance and a keen interest in Data Analytics.Committed to clean code and technical
+    excellence, I thrive on solving complex algorithmic challenges and architecting data-driven web solutions.
+    
+  </p>
+</section>
+
+<!-- Skills -->
+<section class="max-w-5xl mx-auto px-6 py-6">
+  <h2 class="text-2xl font-bold mb-4">Skills</h2>
+  <div class="flex flex-wrap gap-3">
+    <span class="bg-blue-100 dark:bg-blue-900 px-3 py-1 rounded">Java</span>
+    <span class="bg-blue-100 dark:bg-blue-900 px-3 py-1 rounded">Python</span>
+    <span class="bg-blue-100 dark:bg-blue-900 px-3 py-1 rounded">HTML</span>
+    <span class="bg-blue-100 dark:bg-blue-900 px-3 py-1 rounded">CSS</span>
+    <span class="bg-blue-100 dark:bg-blue-900 px-3 py-1 rounded">JavaScript</span>
+    <span class="bg-blue-100 dark:bg-blue-900 px-3 py-1 rounded">Node.js</span>
+    <span class="bg-blue-100 dark:bg-blue-900 px-3 py-1 rounded">React.js</span>
+    <span class="bg-blue-100 dark:bg-blue-900 px-3 py-1 rounded">DSA</span>
+    <span class="bg-blue-100 dark:bg-blue-900 px-3 py-1 rounded">MySql</span>
+    <span class="bg-blue-100 dark:bg-blue-900 px-3 py-1 rounded">MongoDB</span>
+  </div>
+</section>
+
+<!-- Projects -->
+<section id="projects" class="bg-white dark:bg-gray-800 py-12 px-6">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="text-2xl font-bold mb-8">Projects</h2>
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <div class="p-5 bg-gray-50 dark:bg-gray-700 rounded-2xl shadow-soft hover:scale-105 transition">
+        <h3 class="font-bold text-lg">Project 1</h3>
+        <p class="text-sm mt-2">Short description of your project.</p>
+        <a href="#" class="text-blue-500 text-sm mt-2 inline-block">GitHub →</a>
+      </div>
+
+      <div class="p-5 bg-gray-50 dark:bg-gray-700 rounded-2xl shadow-soft hover:scale-105 transition">
+        <h3 class="font-bold text-lg">Project 2</h3>
+        <p class="text-sm mt-2">Short description of your project.</p>
+        <a href="#" class="text-blue-500 text-sm mt-2 inline-block">GitHub →</a>
+      </div>
+
+      <div class="p-5 bg-gray-50 dark:bg-gray-700 rounded-2xl shadow-soft hover:scale-105 transition">
+        <h3 class="font-bold text-lg">Project 3</h3>
+        <p class="text-sm mt-2">Short description of your project.</p>
+        <a href="#" class="text-blue-500 text-sm mt-2 inline-block">GitHub →</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="max-w-5xl mx-auto px-6 py-12 text-center">
+  <h2 class="text-2xl font-bold mb-4">Contact</h2>
+  <p>Email: sanjeevpandey322004@gmail.com</p>
+  <div class="mt-4 flex justify-center gap-4">
+    <a href="https://www.linkedin.com/in/sanjeev-kumar-pandey-6267a8254/" class="underline">LinkedIn</a>
+    <a href="https://github.com/Sanjeev322004" class="underline">GitHub</a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="text-center p-4 bg-gray-200 dark:bg-gray-800">
+  <p>© 2026 Sanjeev. All rights reserved.</p>
+</footer>
+
+<!-- Dark Mode Script -->
+<script>
+  function toggleTheme() {
+    document.documentElement.classList.toggle('dark');
+    localStorage.setItem('theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light');
+  }
+
+  (function () {
+    const saved = localStorage.getItem('theme');
+    if (saved === 'dark') {
+      document.documentElement.classList.add('dark');
+    }
+  })();
+</script>
+
+</body>
+</html> 
